@@ -1,0 +1,324 @@
+{
+  "fps": 24,
+  "master": [
+    1080,
+    1920
+  ],
+  "copia": [
+    478,
+    850
+  ],
+  "audio": "audio.mp4",
+  "planos": [
+    {
+      "desde": 0,
+      "hasta": 24,
+      "archivo": "toma-01.mp4",
+      "entrada": 15.6,
+      "salida": 16.4,
+      "velocidad": 0.8,
+      "centroX": [
+        0.478,
+        0.49,
+        0.49
+      ],
+      "zoom": 1.04,
+      "centroY": 0.518,
+      "luz": 6,
+      "transicion": "corte"
+    },
+    {
+      "desde": 24,
+      "hasta": 41,
+      "archivo": "toma-02.mp4",
+      "entrada": 2.88,
+      "salida": 3.2199999999999998,
+      "velocidad": 0.48,
+      "centroX": [
+        0.555,
+        0.555
+      ],
+      "zoom": 1,
+      "centroY": 0.5,
+      "luz": 0,
+      "transicion": "corte"
+    },
+    {
+      "desde": 41,
+      "hasta": 63,
+      "archivo": "toma-03.mp4",
+      "entrada": 1.16,
+      "salida": 1.5999999999999999,
+      "velocidad": 0.48,
+      "centroX": [
+        0.487,
+        0.487
+      ],
+      "zoom": 1,
+      "centroY": 0.5,
+      "luz": 0,
+      "transicion": "corte"
+    },
+    {
+      "desde": 63,
+      "hasta": 77,
+      "archivo": "toma-04.mp4",
+      "entrada": 1.75,
+      "salida": 2.03,
+      "velocidad": 0.48,
+      "centroX": [
+        0.62,
+        0.62
+      ],
+      "zoom": 1,
+      "centroY": 0.5,
+      "luz": 0,
+      "transicion": "corte"
+    },
+    {
+      "desde": 77,
+      "hasta": 104,
+      "archivo": "toma-05.mp4",
+      "entrada": 0.55,
+      "salida": 1.0899999999999999,
+      "velocidad": 0.48,
+      "centroX": [
+        0.505,
+        0.565
+      ],
+      "zoom": 1,
+      "centroY": 0.5,
+      "luz": 0,
+      "transicion": "corte"
+    },
+    {
+      "desde": 104,
+      "hasta": 128,
+      "archivo": "toma-06.mp4",
+      "entrada": 3.44,
+      "salida": 3.92,
+      "velocidad": 0.48,
+      "centroX": [
+        0.485,
+        0.485
+      ],
+      "zoom": 1,
+      "centroY": 0.5,
+      "luz": 0,
+      "transicion": "corte"
+    },
+    {
+      "desde": 128,
+      "hasta": 143,
+      "archivo": "toma-07.mp4",
+      "entrada": 2.37,
+      "salida": 2.67,
+      "velocidad": 0.48,
+      "centroX": [
+        0.54,
+        0.54
+      ],
+      "zoom": 1,
+      "centroY": 0.5,
+      "luz": 0,
+      "transicion": "corte"
+    },
+    {
+      "desde": 143,
+      "hasta": 203,
+      "archivo": "toma-08.mp4",
+      "entrada": 8.18,
+      "salida": 10.18,
+      "velocidad": 0.8,
+      "centroX": [
+        0.455,
+        0.455,
+        0.463,
+        0.487
+      ],
+      "zoom": 1.14,
+      "centroY": 0.53,
+      "luz": 10,
+      "transicion": "corte"
+    },
+    {
+      "desde": 203,
+      "hasta": 226,
+      "archivo": "toma-09.mp4",
+      "entrada": 1.56,
+      "salida": 2.02,
+      "velocidad": 0.48,
+      "centroX": [
+        0.444,
+        0.444
+      ],
+      "zoom": 1,
+      "centroY": 0.5,
+      "luz": -6,
+      "transicion": "corte"
+    },
+    {
+      "desde": 226,
+      "hasta": 372,
+      "archivo": "toma-10.mp4",
+      "entrada": 16.38,
+      "salida": 19.299999999999997,
+      "velocidad": 0.48,
+      "centroX": [
+        0.536,
+        0.53,
+        0.514,
+        0.505,
+        0.505
+      ],
+      "zoom": 1,
+      "centroY": 0.5,
+      "luz": 5,
+      "transicion": "corte"
+    },
+    {
+      "desde": 372,
+      "hasta": 429,
+      "archivo": "toma-11.mp4",
+      "entrada": 4.19,
+      "salida": 5.33,
+      "velocidad": 0.48,
+      "centroX": [
+        0.41,
+        0.42,
+        0.437
+      ],
+      "zoom": 1,
+      "centroY": 0.5,
+      "luz": -3,
+      "transicion": "corte"
+    },
+    {
+      "desde": 429,
+      "hasta": 508,
+      "archivo": "toma-10.mp4",
+      "entrada": 19.3,
+      "salida": 20.880000000000003,
+      "velocidad": 0.48,
+      "centroX": [
+        0.511,
+        0.522,
+        0.538,
+        0.55
+      ],
+      "zoom": 1,
+      "centroY": 0.5,
+      "luz": 6,
+      "transicion": "corte"
+    },
+    {
+      "desde": 508,
+      "hasta": 610,
+      "archivo": "toma-12.mp4",
+      "entrada": 13.62,
+      "salida": 17.02,
+      "velocidad": 0.8,
+      "centroX": [
+        0.527,
+        0.527,
+        0.523,
+        0.519
+      ],
+      "zoom": 1.12,
+      "centroY": 0.53,
+      "luz": 5,
+      "transicion": "corte"
+    },
+    {
+      "desde": 610,
+      "hasta": 663,
+      "archivo": "toma-13.mp4",
+      "entrada": 5.82,
+      "salida": 6.88,
+      "velocidad": 0.48,
+      "centroX": [
+        0.469,
+        0.469
+      ],
+      "zoom": 1,
+      "centroY": 0.5,
+      "luz": -3,
+      "transicion": "corte"
+    },
+    {
+      "desde": 663,
+      "hasta": 718,
+      "archivo": "toma-14.mp4",
+      "entrada": 3.68,
+      "salida": 4.78,
+      "velocidad": 0.48,
+      "centroX": [
+        0.344,
+        0.266
+      ],
+      "zoom": 1,
+      "centroY": 0.5,
+      "luz": -3,
+      "transicion": "corte"
+    },
+    {
+      "desde": 718,
+      "hasta": 760,
+      "archivo": "toma-15.mp4",
+      "entrada": 4.32,
+      "salida": 5.16,
+      "velocidad": 0.48,
+      "centroX": [
+        0.456,
+        0.418
+      ],
+      "zoom": 1,
+      "centroY": 0.5,
+      "luz": -4,
+      "transicion": "corte"
+    },
+    {
+      "desde": 760,
+      "hasta": 792,
+      "archivo": "toma-16.mp4",
+      "entrada": 9.34,
+      "salida": 10.406666666666666,
+      "velocidad": 0.8,
+      "centroX": [
+        0.6,
+        0.52,
+        0.5
+      ],
+      "zoom": 1,
+      "centroY": 0.5,
+      "luz": 9,
+      "transicion": "corte"
+    },
+    {
+      "desde": 792,
+      "hasta": 907,
+      "archivo": "toma-17.mp4",
+      "entrada": 4.32,
+      "salida": 10.07,
+      "velocidad": 1.2,
+      "centroX": [
+        0.539,
+        0.528,
+        0.515,
+        0.5
+      ],
+      "zoom": 1,
+      "centroY": 0.5,
+      "luz": 11,
+      "transicion": "fundido final de 13 fotogramas"
+    }
+  ],
+  "mascaras": [
+    "piel",
+    "azul",
+    "vegetacion",
+    "blancos",
+    "luz radial"
+  ],
+  "unidades": "intervalos semiabiertos en fotogramas de destino y segundos de origen. CentroX interpolado en intervalos iguales."
+}
